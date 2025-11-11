@@ -1,0 +1,70 @@
+:root {
+  --max-width: 980px;
+  --accent: #0b74de;
+  --muted: #666;
+}
+
+* { box-sizing: border-box; }
+body {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  margin: 0;
+  padding: 16px;
+  color: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+header { width: 100%; max-width: var(--max-width); margin-bottom: 12px; }
+h1 { margin: 0 0 8px 0; }
+main {
+  width: 100%;
+  max-width: var(--max-width);
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 18px;
+}
+
+/* form */
+#form-section {
+  background: #fff;
+  padding: 14px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+#student-form label { display: block; margin-bottom: 8px; font-size: 13px; color: var(--muted); }
+#student-form input[type="text"],
+#student-form input[type="email"],
+#student-form input[type="date"],
+#student-form input[type="file"] {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border-radius: 6px;
+  border: 1px solid #e2e8f0;
+}
+
+/* list */
+#list-section {
+  padding: 14px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+}
+.student-card {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border-bottom: 1px solid #f1f5f9;
+  align-items: center;
+}
+.student-card img { width: 64px; height: 64px; object-fit: cover; border-radius: 8px; background: #f1f5f9; }
+.student-meta { flex: 1; }
+.student-meta h3 { margin: 0; font-size: 16px; }
+.student-meta p { margin: 4px 0 0; color: var(--muted); font-size: 13px; }
+
+.actions { display: flex; gap: 6px; }
+button { cursor: pointer; padding: 8px 10px; border-radius: 8px; border: none; }
+.edit-btn { background: #f7f9fc; }
+.del-btn { background: #ffecec; color: #b00000; }
+
+footer { margin-top: 18px; color: var(--muted); font-size: 13px; }
